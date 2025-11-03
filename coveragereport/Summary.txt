@@ -1,0 +1,43 @@
+Summary
+  Generated on: 03/11/2025 - 09:39:35
+  Coverage date: 03/11/2025 - 09:38:49
+  Parser: Cobertura
+  Assemblies: 1
+  Classes: 21
+  Files: 15
+  Line coverage: 97.8%
+  Covered lines: 356
+  Uncovered lines: 8
+  Coverable lines: 364
+  Total lines: 669
+  Branch coverage: 80.4% (37 of 46)
+  Covered branches: 37
+  Total branches: 46
+  Method coverage: 100% (73 of 73)
+  Full method coverage: 95.8% (70 of 73)
+  Covered methods: 73
+  Fully covered methods: 70
+  Total methods: 73
+
+Blogs                                                          97.8%
+  Blogs.Api.Controllers.CreatePostRequest                       100%
+  Blogs.Api.Controllers.PostController                         96.1%
+  Blogs.Application.Commands.CreatePostCommand                  100%
+  Blogs.Application.Handlers.CreatePostCommandHandler           100%
+  Blogs.Application.Handlers.GetPostByIdQueryHandler           97.9%
+  Blogs.Application.Queries.AuthorDto                           100%
+  Blogs.Application.Queries.GetPostByIdQuery                    100%
+  Blogs.Application.Queries.PostDto                             100%
+  Blogs.Domain.Entities.Author                                  100%
+  Blogs.Domain.Entities.PostReadModel                           100%
+  Blogs.Domain.Events.DomainEvent                               100%
+  Blogs.Domain.Events.PostCreatedEvent                          100%
+  Blogs.Domain.Events.PostState                                 100%
+  Blogs.Infrastructure.EventHandlers.PostCreatedEventHandler    100%
+  Blogs.Infrastructure.Persistence.BlogDbContext                100%
+  Blogs.Infrastructure.Persistence.DatabaseSeeder               100%
+  Blogs.Infrastructure.Persistence.EventStore                   100%
+  Blogs.Infrastructure.Persistence.EventStoreEntry              100%
+  Blogs.Infrastructure.Persistence.PostEventReplayService       100%
+  Blogs.Infrastructure.Persistence.PostReadRepository           100%
+  Program                                                        80%
